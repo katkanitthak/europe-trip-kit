@@ -1,0 +1,19 @@
+{
+  "name": "Eastern Europe Trip 2026",
+  "short_name": "Eastern EU 26",
+  "description": "แผนทริปยุโรปตะวันออก 19 ธ.ค. 2026 – 8 ม.ค. 2027 · Kanittha & Jarturon — ตั๋ว เอกสาร แผนรายวัน และข้อมูลประจำเมือง (ใช้ออฟไลน์ได้)",
+  "lang": "th",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF5EA",
+  "theme_color": "#3F5D43",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

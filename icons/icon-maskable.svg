@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#3F5D43"/>
+  <g transform="translate(256 256) scale(.78) translate(-256 -256)">
+    <path d="M46,120 Q64,150 128,124 Q192,156 256,124 Q320,156 384,124 Q448,150 466,120" fill="none" stroke="#2E4230" stroke-width="10"/>
+    <circle cx="128" cy="136" r="12" fill="#F3C880"/>
+    <circle cx="256" cy="138" r="12" fill="#D96B4A"/>
+    <circle cx="384" cy="136" r="12" fill="#9FC79B"/>
+    <rect x="66" y="170" width="380" height="290" rx="30" fill="#FAF5EA"/>
+    <g transform="rotate(-4 256 315)">
+      <rect x="106" y="225" width="300" height="190" rx="22" fill="#A6432E"/>
+      <line x1="342" y1="246" x2="342" y2="394" stroke="#FAF5EA" stroke-width="6" stroke-dasharray="14 12"/>
+      <text x="136" y="335" font-family="Georgia,serif" font-size="100" fill="#FAF5EA">EU</text>
+      <text x="356" y="326" font-family="Georgia,serif" font-size="52" fill="#F3C880">✻</text>
+    </g>
+    <text x="256" y="438" font-family="Georgia,serif" font-size="36" letter-spacing="12" fill="#3F5D43" text-anchor="middle">TRIP KIT</text>
+  </g>
+</svg>
